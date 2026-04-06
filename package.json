@@ -13,7 +13,7 @@
     "@types/node": "^25.0.3",
     "dotenv": "^17.2.3",
     "typescript": "^5.9.3",
-    "vite": "^7.2.4"
+    "vite": "^7.3.2"
   },
   "dependencies": {
     "maplibre-gl": "^5.15.0"
